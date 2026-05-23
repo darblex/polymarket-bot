@@ -1,0 +1,39 @@
+{
+  "balance": 197.0,
+  "trades": [
+    {
+      "id": "a60e7271",
+      "question": "Mike Johnson out as Speaker by December 31?",
+      "side": "NO",
+      "price": 0.865,
+      "size": 1.0,
+      "reason": "The twins who make people look twice at emergency callouts",
+      "opened_at": "2026-05-23T17:25:34.480180+00:00",
+      "status": "open",
+      "pnl": null
+    },
+    {
+      "id": "d0eb5a26",
+      "question": "Will Jesus Christ return before GTA VI?",
+      "side": "YES",
+      "price": 0.485,
+      "size": 1.0,
+      "reason": "Board of Peace focus on Hamas risks return to war in Gaza, critics say",
+      "opened_at": "2026-05-23T17:25:34.480730+00:00",
+      "status": "open",
+      "pnl": null
+    },
+    {
+      "id": "4b70849e",
+      "question": "Will the next UK election be called by June 30, 2026?",
+      "side": "NO",
+      "price": 0.9485,
+      "size": 1.0,
+      "reason": "The twins who make people look twice at emergency callouts",
+      "opened_at": "2026-05-23T17:25:34.481263+00:00",
+      "status": "open",
+      "pnl": null
+    }
+  ],
+  "total_profit": 0.0
+}

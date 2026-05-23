@@ -1,0 +1,172 @@
+2026-05-23 19:56:57,628 [INFO] 🤖 Polymarket Bot starting | DRY_RUN=True | MIN_EDGE=4%
+2026-05-23 19:56:57,628 [INFO]    MAX_POSITION=$20.0
+2026-05-23 19:56:57,628 [INFO] 🔍 Scanning markets...
+2026-05-23 19:56:57,814 [INFO]    Got 20 markets
+2026-05-23 19:56:57,815 [INFO]    Found 8 opportunities
+2026-05-23 19:56:57,815 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 19:56:57,815 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 19:56:57,815 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 19:56:57,815 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 19:56:57,815 [INFO]    Sleeping 90s...
+2026-05-23 19:57:36,092 [INFO] 🤖 Polymarket Bot starting | DRY_RUN=True | MIN_EDGE=4%
+2026-05-23 19:57:36,093 [INFO]    MAX_POSITION=$20.0
+2026-05-23 19:57:36,093 [INFO] 🔍 Scanning markets...
+2026-05-23 19:57:36,154 [INFO]    Got 20 markets
+2026-05-23 19:57:36,155 [INFO]    Found 8 opportunities
+2026-05-23 19:57:36,155 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 19:57:36,155 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 19:57:36,155 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 19:57:36,155 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 19:57:36,155 [INFO]    Sleeping 90s...
+2026-05-23 19:58:27,815 [INFO] 🔍 Scanning markets...
+2026-05-23 19:58:27,868 [INFO]    Got 20 markets
+2026-05-23 19:58:27,868 [INFO]    Found 8 opportunities
+2026-05-23 19:58:27,868 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 19:58:27,868 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 19:58:27,868 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 19:58:27,869 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 19:58:27,869 [INFO]    Sleeping 90s...
+2026-05-23 19:59:57,869 [INFO] 🔍 Scanning markets...
+2026-05-23 19:59:57,924 [INFO]    Got 20 markets
+2026-05-23 19:59:57,924 [INFO]    Found 8 opportunities
+2026-05-23 19:59:57,924 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 19:59:57,924 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 19:59:57,924 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 19:59:57,924 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 19:59:57,924 [INFO]    Sleeping 90s...
+2026-05-23 20:01:27,925 [INFO] 🔍 Scanning markets...
+2026-05-23 20:01:27,977 [INFO]    Got 20 markets
+2026-05-23 20:01:27,977 [INFO]    Found 8 opportunities
+2026-05-23 20:01:27,977 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:01:27,977 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:01:27,977 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:01:27,977 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:01:27,977 [INFO]    Sleeping 90s...
+2026-05-23 20:02:57,977 [INFO] 🔍 Scanning markets...
+2026-05-23 20:02:58,138 [INFO]    Got 20 markets
+2026-05-23 20:02:58,138 [INFO]    Found 8 opportunities
+2026-05-23 20:02:58,138 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:02:58,138 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:02:58,138 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:02:58,138 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:02:58,138 [INFO]    Sleeping 90s...
+2026-05-23 20:04:28,138 [INFO] 🔍 Scanning markets...
+2026-05-23 20:04:28,192 [INFO]    Got 20 markets
+2026-05-23 20:04:28,193 [INFO]    Found 8 opportunities
+2026-05-23 20:04:28,193 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:04:28,193 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:04:28,193 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:04:28,193 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:04:28,193 [INFO]    Sleeping 90s...
+2026-05-23 20:05:58,193 [INFO] 🔍 Scanning markets...
+2026-05-23 20:05:58,239 [INFO]    Got 20 markets
+2026-05-23 20:05:58,239 [INFO]    Found 8 opportunities
+2026-05-23 20:05:58,239 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:05:58,239 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:05:58,239 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:05:58,239 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:05:58,239 [INFO]    Sleeping 90s...
+2026-05-23 20:07:28,240 [INFO] 🔍 Scanning markets...
+2026-05-23 20:07:28,299 [INFO]    Got 20 markets
+2026-05-23 20:07:28,299 [INFO]    Found 8 opportunities
+2026-05-23 20:07:28,299 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:07:28,299 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:07:28,299 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:07:28,299 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:07:28,299 [INFO]    Sleeping 90s...
+2026-05-23 20:08:58,299 [INFO] 🔍 Scanning markets...
+2026-05-23 20:08:58,440 [INFO]    Got 20 markets
+2026-05-23 20:08:58,440 [INFO]    Found 8 opportunities
+2026-05-23 20:08:58,440 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:08:58,440 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:08:58,440 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:08:58,441 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:08:58,441 [INFO]    Sleeping 90s...
+2026-05-23 20:10:28,441 [INFO] 🔍 Scanning markets...
+2026-05-23 20:10:28,503 [INFO]    Got 20 markets
+2026-05-23 20:10:28,503 [INFO]    Found 8 opportunities
+2026-05-23 20:10:28,503 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:10:28,503 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:10:28,503 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:10:28,503 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:10:28,503 [INFO]    Sleeping 90s...
+2026-05-23 20:11:58,503 [INFO] 🔍 Scanning markets...
+2026-05-23 20:11:58,555 [INFO]    Got 20 markets
+2026-05-23 20:11:58,556 [INFO]    Found 8 opportunities
+2026-05-23 20:11:58,556 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:11:58,556 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:11:58,556 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:11:58,556 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:11:58,556 [INFO]    Sleeping 90s...
+2026-05-23 20:13:28,556 [INFO] 🔍 Scanning markets...
+2026-05-23 20:13:28,608 [INFO]    Got 20 markets
+2026-05-23 20:13:28,608 [INFO]    Found 8 opportunities
+2026-05-23 20:13:28,609 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:13:28,609 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:13:28,609 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:13:28,609 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:13:28,609 [INFO]    Sleeping 90s...
+2026-05-23 20:14:58,609 [INFO] 🔍 Scanning markets...
+2026-05-23 20:14:58,757 [INFO]    Got 20 markets
+2026-05-23 20:14:58,758 [INFO]    Found 8 opportunities
+2026-05-23 20:14:58,758 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:14:58,758 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:14:58,758 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:14:58,758 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:14:58,758 [INFO]    Sleeping 90s...
+2026-05-23 20:16:28,758 [INFO] 🔍 Scanning markets...
+2026-05-23 20:16:28,824 [INFO]    Got 20 markets
+2026-05-23 20:16:28,824 [INFO]    Found 8 opportunities
+2026-05-23 20:16:28,824 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:16:28,824 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:16:28,824 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:16:28,824 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:16:28,824 [INFO]    Sleeping 90s...
+2026-05-23 20:17:58,824 [INFO] 🔍 Scanning markets...
+2026-05-23 20:17:58,885 [INFO]    Got 20 markets
+2026-05-23 20:17:58,885 [INFO]    Found 8 opportunities
+2026-05-23 20:17:58,885 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:17:58,885 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:17:58,885 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:17:58,885 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:17:58,885 [INFO]    Sleeping 90s...
+2026-05-23 20:19:28,885 [INFO] 🔍 Scanning markets...
+2026-05-23 20:19:28,941 [INFO]    Got 20 markets
+2026-05-23 20:19:28,941 [INFO]    Found 8 opportunities
+2026-05-23 20:19:28,941 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:19:28,941 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:19:28,941 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:19:28,941 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:19:28,941 [INFO]    Sleeping 90s...
+2026-05-23 20:20:58,941 [INFO] 🔍 Scanning markets...
+2026-05-23 20:20:59,084 [INFO]    Got 20 markets
+2026-05-23 20:20:59,084 [INFO]    Found 8 opportunities
+2026-05-23 20:20:59,084 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:20:59,084 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:20:59,084 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:20:59,084 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:20:59,084 [INFO]    Sleeping 90s...
+2026-05-23 20:22:29,084 [INFO] 🔍 Scanning markets...
+2026-05-23 20:22:29,145 [INFO]    Got 20 markets
+2026-05-23 20:22:29,145 [INFO]    Found 8 opportunities
+2026-05-23 20:22:29,145 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:22:29,145 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:22:29,145 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:22:29,145 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:22:29,145 [INFO]    Sleeping 90s...
+2026-05-23 20:23:59,145 [INFO] 🔍 Scanning markets...
+2026-05-23 20:23:59,198 [INFO]    Got 20 markets
+2026-05-23 20:23:59,198 [INFO]    Found 8 opportunities
+2026-05-23 20:23:59,198 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:23:59,198 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:23:59,198 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:23:59,198 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:23:59,198 [INFO]    Sleeping 90s...
+2026-05-23 20:25:29,199 [INFO] 🔍 Scanning markets...
+2026-05-23 20:25:29,255 [INFO]    Got 20 markets
+2026-05-23 20:25:29,255 [INFO]    Found 8 opportunities
+2026-05-23 20:25:29,255 [INFO] 🎯 OPPORTUNITY: Will Harvey Weinstein be sentenced to less than 5 years in prison?
+2026-05-23 20:25:29,255 [INFO]    Side=YES Price=0.0295 Edge=47.0% Strategy=extreme_underpriced_yes
+2026-05-23 20:25:29,255 [INFO]    Size=$18.82 | Token=77166477669007661974218999697956080000161736671391584414287437514245884953047
+2026-05-23 20:25:29,255 [INFO]    [DRY RUN] Would BUY 18.82 USDC of YES @ 0.0295
+2026-05-23 20:25:29,255 [INFO]    Sleeping 90s...

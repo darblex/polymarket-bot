@@ -1,0 +1,4 @@
+py-clob-client>=0.17.5
+python-dotenv
+requests
+openai>=1.0.0
